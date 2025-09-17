@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Kullanıcı Profili</title>
+</head>
+<body>
+    {# Bu bir Jinja2 yorum satırıdır ve HTML'de görünmez #}
+
+    {% if kisi %}
+        <h1>Merhaba, {{ kisi }}!</h1>
+        <p>Burası senin profil sayfan.</p>
+    {% else %}
+        <h1>Merhaba, Misafir!</h1>
+        <p>Lütfen bir kullanıcı adı belirt.</p>
+    {% endif %}
+
+</body>
+</html>
